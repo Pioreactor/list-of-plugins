@@ -89,5 +89,12 @@
         "homepage": "https://www.laerke.eu",
         "description": "A pressure sensor system for online tracking and analysis of gas formation or consumption in vials.",
         "latest_version_available": "1.0.3"
+    },
+    {
+        "name": "pioreactor-gravimetric",
+        "author": "Milo Lab (G.I. Goldberg)",
+        "homepage": "https://github.com/gil-gold/pioreactor-gravimetric",
+        "description": "Weigh the media bottle of a Pioreactor: measure every dose and show the effective dilution rate",
+        "latest_version_available": "1.3.0"
     }
 ]
